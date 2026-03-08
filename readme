@@ -1,0 +1,13 @@
+# Matrix-File-Manager
+
+A simple C++ object-oriented program that generates a 10x10 identity matrix, saves it to a text file, and reads it back to the console.
+
+## Features
+- **OOP Structure**: Uses a `MatrixManager` class to encapsulate data and operations.
+- **File I/O**: Implements file writing (`std::ofstream`) and reading (`std::ifstream`).
+- **Algorithm**: Populates a 2D array using conditional logic (diagonal matrix).
+
+## How to run
+1. Clone the repository.
+2. Compile with g++: `g++ main.cpp -o matrix`.
+3. Run the executable: `./matrix`.
